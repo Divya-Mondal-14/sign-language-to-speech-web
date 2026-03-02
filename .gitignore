@@ -1,0 +1,30 @@
+# Python virtual environment
+backend/venv/
+
+# Python cache files
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# MediaPipe model file (large file, no need to push)
+backend/hand_landmarker.task
+
+# Environment variables
+.env
+.env.local
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
